@@ -1,0 +1,2 @@
+/* small overrides to keep the visual rhythm after heading-tag cleanup */
+.elementor-widget-heading h2.elementor-heading-title.elementor-size-xl { line-height: 1.4em; }
